@@ -1,0 +1,1 @@
+import{t as e}from"./pagination.CsFABYEQ.js";for(let t of document.querySelectorAll(`[data-pagination-for]`))t.dataset.paginationFor&&e(t.dataset.paginationFor);
